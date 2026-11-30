@@ -261,7 +261,6 @@ The project includes:
 
 ✔ Data Visualization
 
-## Power BI Dashboard
 
 ## Power BI Dashboard
 
