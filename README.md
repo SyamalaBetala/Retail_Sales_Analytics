@@ -263,10 +263,12 @@ The project includes:
 
 ## Power BI Dashboard
 
+## Power BI Dashboard
+
 ### 1. Sales Overview
 
-![Sales Overview](Screenshots/Sales_Overview.png)
+![Sales Overview](Power%20BI/Screenshots/Sales_Overview.png)
 
 ### 2. Product and Customer Analysis
 
-![Product and Customer Analysis](Screenshots/Product_Customer_Analysis.png)
+![Product and Customer Analysis](Power%20BI/Screenshots/Product_Customer_Analysis.png)
