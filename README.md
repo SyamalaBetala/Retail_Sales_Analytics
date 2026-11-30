@@ -264,6 +264,8 @@ The project includes:
 
 ## Power BI Dashboard
 
+Created a simple two-page dashboard using Power BI Desktop, connected to the SQL Server database.
+
 ### 1. Sales Overview
 
 ![Sales Overview](Power%20BI/Screenshots/Sales_Overview.png)
